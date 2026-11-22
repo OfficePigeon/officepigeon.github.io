@@ -9,7 +9,6 @@ import GitHubLogoIcon from "@/components/icons/logos/GitHubLogoIcon.vue";
 import TumblrLogoIcon from "@/components/icons/logos/TumblrLogoIcon.vue";
 import DiscordLogoIcon from "@/components/icons/logos/DiscordLogoIcon.vue";
 import VGenLogoIcon from "@/components/icons/logos/VGenLogoIcon.vue";
-import ModrinthLogoIcon from "@/components/icons/logos/ModrinthLogoIcon.vue";
 </script>
 
 <template>

@@ -57,7 +57,7 @@ export default {
 
 			removeById("site-footer-icons");
 			let e = document.getElementById("site-footer-copyright");
-			if (e) e.innerHTML = "Copyright &copy2016-" +  new Date().getFullYear().toString() + " Aidan Buffum"
+			if (e) e.innerHTML = "Copyright &copy2016-" +  new Date().getFullYear().toString() + " my name lmao"
 		}
 		refactorHeaderFooter();
 		setInterval(refactorHeaderFooter, 1000);
@@ -77,16 +77,19 @@ main {
 	<div style="min-width:700px">
 		<h1>Portfolio - Aidan Buffum</h1>
 		<div style="display: flex;align-items:center;justify-content:center;flex-wrap:wrap;height:36px;line-height:36px;vertical-align:center">
-			<a href="mailto:aabuffum@gmail.com" target="_blank" title="Email">
+			<a href="mailto:aabuffum@gmail.com" target="_blank" title="Email" class="tooltip">
 				<EmailIcon class="social-icon hover-filtered" style="padding:0 10px 0 0"/>
+				<span class="tooltipText" style="bottom:32px;margin-left:-10px">Email Me</span>
 			</a>
 			<a href="mailto:aabuffum@gmail.com" target="_blank" title="Email">aabuffum@gmail.com</a>
-			<a href="/pdf/portfolio/Resume.pdf" target="_blank" title="Resume">
+			<a href="/pdf/portfolio/Resume.pdf" target="_blank" title="Resume" class="tooltip">
 				<FileIcon class="social-icon hover-filtered" style="padding-left: 10px"/>
+				<span class="tooltipText" style="bottom:34px;margin-left:10px">PDF</span>
 			</a>
 			<a href="/pdf/portfolio/Resume.pdf" target="_blank" title="Resume">Resume</a>
-			<a href="tel:+14018718494" target="_blank" title="Phone">
+			<a href="tel:+14018718494" target="_blank" title="Phone" class="tooltip">
 				<PhoneIcon class="social-icon hover-filtered" style="padding-left: 10px"/>
+				<span class="tooltipText" style="bottom:34px;margin-left:10px">Call Me</span>
 			</a>
 			<a href="tel:+14018718494" target="_blank" title="Phone">+1(401)871-8494 </a>
 		</div>
@@ -109,19 +112,22 @@ main {
 								<div class="showcase-tag">WebGL</div>
 								<div class="showcase-tag">Mobile</div>
 							</div>
-							<div class="showcase-gallery" style="height:200px;min-height:200px;max-height:200px">
+							<div class="showcase-gallery" style="height:180px;min-height:180px;max-height:180px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! game" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_0.png">
+										<img alt="A screenshot of the Now We're Talking! game showing the player several dialogue options" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_0.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a Now We're Talking! level introduction screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_1.png">
+										<img alt="A screenshot of the Now We're Talking! game providing feedback to the player after a decision" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! episode selection screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_2.png">
+										<img alt="A screenshot of a Now We're Talking! level introduction screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! character customization screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_3.png">
+										<img alt="A screenshot of the Now We're Talking! episode selection screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_3.png">
+									</swiper-slide>
+									<swiper-slide>
+										<img alt="A screenshot of the Now We're Talking! character customization screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -132,20 +138,20 @@ main {
 							<p class="showcase-description showcase-little-text">
 								Presented at the <a href="https://seriousplayconf.com/" target="_blank">Serious Play Conference</a>
 								<span title="Serious Play Conference Presentation (2021)">
-							<a href="/pdf/portfolio/SeriousPlayConf2021.pdf" target="_blank">
-								<PresentationIcon class="filtered showcase-little-text-icon"/>
-							</a>
-						</span>
+									<a href="/pdf/portfolio/SeriousPlayConf2021.pdf" target="_blank">
+										<PresentationIcon class="filtered showcase-little-text-icon"/>
+									</a>
+								</span>
 								and the <a href="https://www.thenarrativesociety.org/" target="_blank">International Conference on Narrative</a>
 								and <a href="https://www.mitre.org/news-insights/impact-story/mitres-latest-serious-game-works-level-personal-relationships" target="_blank">featured</a>
 								<span title="Article - MITRE’s Latest Serious Game Works to Level Up Personal Relationships (2022)">
-							<a href="/pdf/portfolio/MITRE-Article-2022-01-12.pdf" target="_blank">
-								<FileIcon class="filtered showcase-little-text-icon"/>
-							</a>
-						</span>
+									<a href="/pdf/portfolio/MITRE-Article-2022-01-12.pdf" target="_blank">
+										<FileIcon class="filtered showcase-little-text-icon"/>
+									</a>
+								</span>
 								by <a href="https://www.mitre.org/" target="_blank">The MITRE Corporation</a>
 							</p>
-						</div> <!-- Now We're Talking! --> <!-- Co-Authors: Beth Elson, Peter Leveille, Tony Andarian, Amanda Andrei -->
+						</div> <!-- Now We're Talking! --> <!-- Co-Authors: Beth Elson, Peter Leveille, Tony Donadio, Amanda Andrei, Jeff Stanley -->
 						<div class="tall-showcase">
 							<h2 style="font-size:18px">Keeping Up With The Smiths</h2>
 							<div class="showcase-tags">
@@ -215,6 +221,39 @@ main {
 							</p>
 						</div> <!-- Loki's Marauders --> <!-- Co-Authors: Josh LeFevre, Peter Leveille -->
 						<div class="tall-showcase">
+							<h2>Course of Action Simulation Engine</h2>
+							<div class="showcase-tags">
+								<div class="showcase-tag">Strategy</div>
+								<div class="showcase-tag">Simulation</div>
+								<div class="showcase-tag">Wargame</div>
+								<div class="showcase-tag">TypeScript</div>
+							</div>
+							<div class="showcase-gallery" style="height:170px;min-height:170px;max-height:170px">
+								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
+									<swiper-slide>
+										<img alt="A facilitator walks participants through a game built in the C.A.S.E engine" class="slide" src="@/assets/img/portfolio/case/Facilitator.png">
+									</swiper-slide>
+									<swiper-slide>
+										<img alt="A gameplay screenshot from a game built in the C.A.S.E engine" class="slide" src="@/assets/img/portfolio/case/DigitalSilkRoadGame.png">
+									</swiper-slide>
+								</swiper>
+							</div>
+							<p class="showcase-description">
+								A strategy and war game engine designed for distributed and asynchronous global play. Facilitators
+								customize roles, resources, objectives, game speed, and design, supported by a robust REST API and
+								automatic capture of game data and player strategies for analysis.
+							</p>
+							<p class="showcase-description showcase-little-text">
+								<a href="https://www.mitre.org/our-impact/intellectual-property/course-action-simulation-engine-case" target="_blank">Featured</a>
+								<span title="Article - Course of Action Simuation Engine (C.A.S.E) (2023)">
+									<a href="/pdf/portfolio/MITRE-Article-2023-08-04.pdf" target="_blank">
+										<FileIcon class="filtered showcase-little-text-icon"/>
+									</a>
+								</span>
+								by <a href="https://www.mitre.org/" target="_blank">The MITRE Corporation</a>
+							</p>
+						</div> <!-- Course of Action Simulation Engine --> <!-- Co-Authors: Peter Leveille, Isabel Tuson, Josh Elliott -->
+						<div class="tall-showcase">
 							<h2>TimeQuake Escape!</h2>
 							<div class="showcase-tags">
 								<div class="showcase-tag">Experiment</div>
@@ -272,6 +311,15 @@ main {
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
 										<img alt="A screenshot of the workplace violence scenarios game" class="slide" src="@/assets/img/portfolio/NWT/WorkplaceViolence.png">
+									</swiper-slide>
+									<swiper-slide>
+										<img alt="A screenshot of the workplace violence scenarios game" class="slide" src="@/assets/img/portfolio/NWT/WorkplaceViolence_2.png">
+									</swiper-slide>
+									<swiper-slide>
+										<img alt="A screenshot of the workplace violence scenarios game" class="slide" src="@/assets/img/portfolio/NWT/WorkplaceViolence_3.png">
+									</swiper-slide>
+									<swiper-slide>
+										<img alt="A screenshot of the workplace violence scenarios game" class="slide" src="@/assets/img/portfolio/NWT/WorkplaceViolence_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -390,7 +438,7 @@ main {
 								A game teaching logical and critical thinking skills for ages 5-14+ with varied rules by age group. Players
 								use cards to move robots to their secret goals and set others back.
 							</p>
-						</div> <!-- Robo Race -->
+						</div> <!-- Robo Race --> <!-- Solo Project --> <!-- In collaboration with Hasbro -->
 					</div>
 				</TabPanel>
 				<TabPanel value="entertainment-games-tab">
@@ -627,7 +675,7 @@ main {
 								Players race to build the largest planet they can. With Katamari-inspired rolling, planets grow and real
 								orbits and pilfered moons.
 							</p>
-						</div> <!-- Little Worlds -->
+						</div> <!-- Little Worlds --> <!-- Solo Project -->
 						<div class="medium-showcase">
 							<h2>I Dig It</h2>
 							<div class="showcase-tags">
@@ -663,7 +711,7 @@ main {
 							<p class="showcase-description showcase-little-text">
 								* Controllers are required to play this game.
 							</p>
-						</div> <!-- I Dig It -->
+						</div> <!-- I Dig It --> <!-- Solo Project -->
 						<div class="medium-showcase">
 							<h2>Wizards vs. Robots</h2>
 							<div class="showcase-tags">
@@ -733,7 +781,7 @@ main {
 								There's nothing out of the ordinary about Joe A. Verage. Outside his barista day-job, he's just an
 								average joe. Grab a coffee and have some fun!
 							</p>
-						</div> <!-- Joe -->
+						</div> <!-- Joe --> <!-- Solo Project -->
 						<div class="medium-showcase">
 							<h2>Take A Breather</h2>
 							<div class="showcase-tags">
@@ -761,7 +809,7 @@ main {
 							<p class="showcase-description">
 								A QWOP-style slapstick game about a shark out of water. Seek out hydration and stop to Take a Breather.
 							</p>
-						</div> <!-- Take A Breather -->
+						</div> <!-- Take A Breather --> <!-- Solo Project -->
 						<div class="medium-showcase">
 							<h2>Murder Bee Wrote</h2>
 							<div class="showcase-tags">
@@ -848,7 +896,7 @@ main {
 								A simple runner-shooter game about a submarine blasting others out of the water as it moves even deeper
 								beneath the surface.
 							</p>
-						</div> <!-- Beneath The Surface -->
+						</div> <!-- Beneath The Surface --> <!-- Solo Project -->
 					</div>
 				</TabPanel>
 				<TabPanel value="technical-work-tab">
@@ -898,6 +946,58 @@ main {
 								</div>
 							</div>
 						</div> <!-- Quilt Generation for Computer Science Education --> <!-- Co-Authors: Anne Sullivan, Gillian Smith, Trusting Inekwe, Fareya Ikram -->
+						<div class="wide-showcase" style="width:560px">
+							<h2>Scalable Hybrid Computing</h2>
+							<div class="showcase-tags">
+								<div class="showcase-tag">Game Streaming</div>
+								<div class="showcase-tag">System Measurement</div>
+								<div class="showcase-tag">User Experience</div>
+								<div class="showcase-tag">Experimentation</div>
+							</div>
+							<div class="wide-showcase-content">
+								<div class="showcase-gallery">
+									<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
+										<swiper-slide>
+											<img alt="A screenshot of the RIDE application in the hybrid computing experiment" class="slide" src="@/assets/img/portfolio/HybridComputing.png">
+										</swiper-slide>
+									</swiper>
+								</div>
+								<div class="showcase-description-section">
+									<p class="showcase-description">
+										Leveraging the <a href="https://ride.ict.usc.edu/" target="_blank">RIDE</a> application to stand up
+										and evaluate NVIDIA GeForce Now streaming servers for the scalable implementation low-latency,
+										multi-user training and experimentation.
+									</p>
+									<p class="showcase-description showcase-little-text">
+										In collaboration with <a href="https://ict.usc.edu/" target="_blank">USC Institute for Creative Technologies</a>
+									</p>
+								</div>
+							</div>
+						</div> <!-- Hybrid Computing --> <!-- Co-Authors: Sacha Panic, John Pham, Kaeden Le, David Laratta, Brian Parrish, Bruce Gorski --> <!-- In collaboration with NVIDIA, Cole Engineering Services (CESI), and USC ICT under DEVCOM Soldier Center STTC -->
+						<div class="wide-showcase" style="width:300px">
+							<h2 style="font-size:20px">Digital Twins for Collision Avoidance</h2>
+							<div class="showcase-tags" style="height:40px">
+								<div class="showcase-tag">Machine Learning</div>
+								<div class="showcase-tag">C++</div>
+								<div class="showcase-tag">ROS</div>
+								<div class="showcase-tag">Python</div>
+								<div class="showcase-tag">AirSim</div>
+								<div class="showcase-tag">Webots</div>
+								<div class="showcase-tag">Unreal Engine</div>
+							</div>
+							<div class="showcase-description-section">
+								<p class="showcase-description">
+									A digital twin framework for
+									<a href="https://microsoft.github.io/AirSim/" target="_blank">AirSim</a> and
+									<a href="https://github.com/cyberbotics/webots" target="_blank">Webots</a> simulations operating large
+									swarms of virtual UAS platforms in real time alongside physical systems to facilitate training and
+									efficacy evaluation of autonomous collision avoidance systems.
+								</p>
+								<p class="showcase-description showcase-little-text">
+									Submitted to the <a href="https://scitech.aiaa.org/" target="_blank">AIAA SciTech Forum</a>
+								</p>
+							</div>
+						</div> <!-- Digital Twins for Collision Avoidance --> <!-- Co-Authors: Anahita Imanian, Matthew Sabin, Austin Whitesell, Anthony Matthews -->
 						<div class="wide-showcase" style="width:868px">
 							<h2>Data Generation for Computer Vision Segmentation</h2>
 							<div class="showcase-tags">
@@ -923,14 +1023,40 @@ main {
 										A framework built on top of the <a href="https://microsoft.github.io/AirSim/" target="_blank">AirSim</a>
 										tool for generating broad sets of variable synthetic data for the training of autonomous vehicle systems.
 										Data is generated with real-world visual fidelity with automatic variation in environmental weather, camera
-										conditions, and uncertain environments in a perfect-information simulation space. All data is automatically
+										conditions, and uncertain environments in a perfect-information simulation space.
+									</p>
+									<p class="showcase-description">
+										All data is automatically
 										annotated with temperature, distance, and semantic segmentation information to ease the burden of manual
 										labeling and expedite the training of systems relying on camera, radar, and lidar systems for autonomous
 										ground navigation.
 									</p>
 								</div>
 							</div>
-						</div> <!-- Synthetic Data Generation for Autonomous Vehicles -->
+						</div> <!-- Synthetic Data Generation for Autonomous Vehicles --> <!-- Co-Authors: Daniel Powell, Cody Priess, Chris Galvan, Nicholas Arcaro -->
+						<div class="wide-showcase" style="width:300px">
+							<h2 style="font-size:20px">One World Terrain Experimentation</h2>
+							<div class="showcase-tags" style="height:40px">
+								<div class="showcase-tag">Real World Data</div>
+								<div class="showcase-tag">Procedural Generation</div>
+								<div class="showcase-tag">C++</div>
+								<div class="showcase-tag">Python</div>
+								<div class="showcase-tag">Unity</div>
+								<div class="showcase-tag">Unreal Engine</div>
+							</div>
+							<div class="showcase-description-section">
+								<p class="showcase-description">
+									Utilizing public datasets for street maps, terrain information, and land use information to
+									generate high-fidelity and immersive environments for games, simulations, and training
+									tools in real time.
+								</p>
+								<p class="showcase-description showcase-little-text">
+									Part of the
+									<a href="https://www.cpest3.army.mil/Project-Offices/PM-SIM/-PdM-CSE/OWT/" target="_blank">One World Terrain</a>
+									project.
+								</p>
+							</div>
+						</div> <!-- One World Terrain Experimentation --> <!-- Co-Authors: Brian Parrish, Zachary Evans, David Prochnow, Steven Prine -->
 						<div class="wide-showcase" style="width:560px">
 							<h2>Mario Level and Quilt Generator</h2>
 							<div class="showcase-tags">
@@ -971,27 +1097,40 @@ main {
 								</div>
 							</div>
 						</div> <!-- Mario Level and Quilt Generator --> <!-- Co-Authors: Hung Hong, Remy Kaldawy -->
-						<div class="wide-showcase" style="width:300px">
-							<h2 style="font-size:20px">Digital Twins for Collision Avoidance</h2>
-							<div class="showcase-tags" style="height:40px">
-								<div class="showcase-tag">Machine Learning</div>
+						<div class="wide-showcase" style="width:868px">
+							<h2 style="font-size: 19px;">Interoperability and Data-Augmentation Framework for System Simulation</h2>
+							<div class="showcase-tags">
+								<div class="showcase-tag">Simulation</div>
+								<div class="showcase-tag">Interoperability</div>
 								<div class="showcase-tag">C++</div>
-								<div class="showcase-tag">ROS</div>
+								<div class="showcase-tag">C#</div>
 								<div class="showcase-tag">Python</div>
-								<div class="showcase-tag">AirSim</div>
-								<div class="showcase-tag">Webots</div>
 								<div class="showcase-tag">Unreal Engine</div>
+								<div class="showcase-tag">AFSIM</div>
+								<div class="showcase-tag">ArduPilot</div>
 							</div>
-							<div class="showcase-description-section">
-								<p class="showcase-description">
-									A digital twin architecture built on top of
-									<a href="https://microsoft.github.io/AirSim/" target="_blank">AirSim</a> and
-									<a href="https://github.com/cyberbotics/webots" target="_blank">Webots</a> simulations for operating
-									large swarms of virtual UAS platforms in real time alongside physical systems to facilitate training
-									and efficacy evaluation of autonomous collision avoidance systems.
-								</p>
+							<div class="wide-showcase-content">
+								<div class="showcase-gallery" style="height:200px;min-height:200px;max-height:200px">
+									<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
+										<swiper-slide>
+											<img alt="A screenshot of a simulated UAS in flight over an ocean with visible analytical markings" class="slide" src="@/assets/img/portfolio/radius.png">
+										</swiper-slide>
+									</swiper>
+								</div>
+								<div class="showcase-description-section">
+									<p class="showcase-description">
+										A simulation tool combining the capabilities of modern gaming and simulation engines with
+										hardware in the loop (HITL) and software in the loop (SITL) systems to create a common simulation
+										environment for flight platforms under test.
+									</p>
+									<p class="showcase-description">
+										The tool augments digital twin data and the output of
+										integrated testing frameworks with additional physical state information and simulated data that is
+										often omitted or ignored by traditional simulation platforms.
+									</p>
+								</div>
 							</div>
-						</div> <!-- Digital Twins for Collision Avoidance -->
+						</div> <!-- Requirements Assessment Directory and Instrumentation Utility for Simulation --> <!-- Co-Authors: Zachary Evans, Timothy Masek -->
 						<div class="wide-showcase" style="width:868px">
 							<h2>Reprogrammable Puzzle Box for Escape Rooms</h2>
 							<div class="showcase-tags">

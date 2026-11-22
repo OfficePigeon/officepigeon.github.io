@@ -23,7 +23,8 @@ const routes = [
 	{ path: '/attributions', component: Attributions, meta: { title: 'Attributions - wich.fun' } },
 	{ path: '/excitingchess', component: ExcitingChess, meta: { title: 'Exciting Chess - wich.fun' } },
 	{ path: '/mods', component: Mods, meta: { title: 'Mods - wich.fun' } },
-	{ path: '/portfolio/aidan-buffum', component: Portfolio, meta: { title: 'Portfolio - Aidan Buffum' } },
+	{ path: '/portfolio', component: Portfolio, meta: { title: 'Portfolio' } },
+	{ path: '/portfolio/:pathMatch(.*)*', redirect: { path: '/portfolio' } },
 	{ path: '/directory', component: Directory, meta: { title: 'Directory - wich.fun' } },
 	{ path: '/discord-timestamps', component: DiscordTimestamps, meta: { title: 'Discord Timestamps - wich.fun' } },
 	//404 Page
