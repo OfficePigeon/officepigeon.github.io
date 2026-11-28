@@ -57,7 +57,7 @@ export default {
 
 			removeById("site-footer-icons");
 			let e = document.getElementById("site-footer-copyright");
-			if (e) e.innerHTML = "Copyright &copy2016-" +  new Date().getFullYear().toString() + " my name lmao"
+			if (e) e.innerHTML = "Copyright &copy2016-" +  new Date().getFullYear().toString() + " Aidan Buffum"
 		}
 		refactorHeaderFooter();
 		setInterval(refactorHeaderFooter, 1000);
