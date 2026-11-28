@@ -115,19 +115,35 @@ main {
 							<div class="showcase-gallery" style="height:180px;min-height:180px;max-height:180px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! game showing the player several dialogue options" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_0.png">
+										<img
+												alt="A player has several dialogue options to speak with an upset character. Icons indicate that
+												the character's trust in the player is low. Icons to the sides of the dialogue options indicate
+												that they may each be examples of positive or negative behaviors"
+												class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_0.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! game providing feedback to the player after a decision" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_1.png">
+										<img
+												alt="A player receives feedback after making a dialogue choice. Icons indicate that their choice
+												was an example of positive behavior and a virtual therapist character explains why"
+												class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a Now We're Talking! level introduction screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_2.png">
+										<img
+												alt="An opening screen for a level, describing the setting of the episode and the emotional
+												intelligence learning goals for the episode: commitment and betrayal"
+												class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! episode selection screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_3.png">
+										<img
+												alt="A level selection screen showing player's scores in each episode. Episodes the player has
+												not unlocked are grayed out"
+												class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_3.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of the Now We're Talking! character customization screen" class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_4.png">
+										<img
+												alt="A character customization screen for the player's virtual partner character. There are
+												options for names, pronouns, facial features, and the character's outfit"
+												class="slide" src="@/assets/img/portfolio/NWT/NowWereTalking_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -163,7 +179,11 @@ main {
 							<div class="showcase-gallery" style="height:200px;min-height:200px;max-height:200px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the Keeping Up With The Smiths game" class="slide" src="@/assets/img/portfolio/KeepingUpWithTheSmiths.png">
+										<img
+												alt="The results of an in-game event. The player's neighbors are shocked that Alice was fined
+												during an outdoor watering ban. The player's lawn is greener and Jose tells the player he knows
+												their lawn is greener from using Alice's water on their lawn"
+												class="slide" src="@/assets/img/portfolio/KeepingUpWithTheSmiths.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -183,16 +203,27 @@ main {
 							<div class="showcase-gallery" style="height:170px;min-height:170px;max-height:170px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the Loki's Marauders game" class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_1.png">
+										<img
+												alt="Four monsters argue about their plans. A troll accuses the others of threatening their
+												 survival while the player has options to accept his argument, accuse him of manipulation, or
+												 ignore him"
+												class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a Loki's Marauders tutorial screen" class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_4.png">
+										<img
+												alt="An introduction screen explaining the player's goals and primary resource during the game"
+												class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_4.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a Loki's Marauders tutorial screen" class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_8.png">
+										<img
+												alt="A tutorial screen explaining the game's event system and decision-making rules"
+												class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_8.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a Loki's Marauders event screen" class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_9.png">
+										<img
+												alt="An event screen where the player has the option to attack or parlay with a mystery ship.
+												Attacking is in the player's best interest"
+												class="slide" src="@/assets/img/portfolio/NWT/LokisMarauders_9.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -231,10 +262,14 @@ main {
 							<div class="showcase-gallery" style="height:170px;min-height:170px;max-height:170px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A facilitator walks participants through a game built in the C.A.S.E engine" class="slide" src="@/assets/img/portfolio/case/Facilitator.png">
+										<img
+												alt="A facilitator walks participants through a game built in the C.A.S.E engine"
+												class="slide" src="@/assets/img/portfolio/case/Facilitator.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot from a game built in the C.A.S.E engine" class="slide" src="@/assets/img/portfolio/case/DigitalSilkRoadGame.png">
+										<img
+												alt="A gameplay screenshot from a game built in the C.A.S.E engine"
+												class="slide" src="@/assets/img/portfolio/case/DigitalSilkRoadGame.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -263,10 +298,15 @@ main {
 							<div class="showcase-gallery" style="height:170px;min-height:170px;max-height:170px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the TimeQuake Escape! game" class="slide" src="@/assets/img/portfolio/nwt/TimeQuake_1.png">
+										<img
+												alt="A survey screen from the game, asking the player a question from the United States census.
+												A Time Oracle character provides helpful information about how to answer the question."
+												class="slide" src="@/assets/img/portfolio/nwt/TimeQuake_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of the TimeQuake Escape! introduction screen" class="slide" src="@/assets/img/portfolio/NWT/TimeQuake_2.png">
+										<img
+												alt="A screenshot of the TimeQuake Escape! introduction screen"
+												class="slide" src="@/assets/img/portfolio/NWT/TimeQuake_2.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -339,7 +379,10 @@ main {
 							<div class="showcase-gallery" style="height:200px;min-height:200px;max-height:200px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the interview simulation exercise" class="slide" src="@/assets/img/portfolio/NWT/InterviewSimulationExercise.png">
+										<img
+												alt="A gameplay screenshot providing feedback to a player who has asked an inappropriate
+												question during the planning for a hiring interview"
+												class="slide" src="@/assets/img/portfolio/NWT/InterviewSimulationExercise.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -359,7 +402,10 @@ main {
 							<div class="showcase-gallery" style="height:190px;min-height:190px;max-height:190px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screenshot of the Agile Tactics game" class="slide" src="@/assets/img/portfolio/NWT/AgileTactics.png">
+										<img
+												alt="The result screen after a player has given the game characters helpful and accurate advice.
+												A coach character elaborates on why the player's choice was correct"
+												class="slide" src="@/assets/img/portfolio/NWT/AgileTactics.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -380,16 +426,25 @@ main {
 							<div class="showcase-gallery" style="height:240px;min-height:240px;max-height:240px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The cover design for the Dollar Domination game" class="slide" src="@/assets/img/portfolio/dollardomination/cover.png">
+										<img
+												alt="A board game cover for Dollar Domination: A Game of Unregulated Capitalism"
+												class="slide" src="@/assets/img/portfolio/dollardomination/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo of the components for the Dollar Domination game" class="slide" src="@/assets/img/portfolio/dollardomination/dollarDomination.png">
+										<img
+												alt="A photo of a game board, cards, and pieces for the Dollar Domination game"
+												class="slide" src="@/assets/img/portfolio/dollardomination/dollarDomination.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A showcase of the industries in the Dollar Domination game" class="slide" src="@/assets/img/portfolio/dollardomination/industries.png">
+										<img
+												alt="A showcase of the industries players control in the Dollar Domination game"
+												class="slide" src="@/assets/img/portfolio/dollardomination/industries.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo showing games being presented to Games for Change attendees" class="slide" src="@/assets/img/portfolio/dollardomination/gamesforchange.png">
+										<img
+												alt="One of the game's developers presents the game to attendees at the Games for Change
+												Festival"
+												class="slide" src="@/assets/img/portfolio/dollardomination/gamesforchange.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -418,19 +473,29 @@ main {
 							<div class="showcase-gallery" style="height:270px;min-height:270px;max-height:270px">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The cover design for the Robo Race game" class="slide" src="@/assets/img/portfolio/roborace/shorterCover.png">
+										<img
+												alt="A board game cover for Robo Race"
+												class="slide" src="@/assets/img/portfolio/roborace/shorterCover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo of the components for the Robo Race game" class="slide" src="@/assets/img/portfolio/roborace/componentsSpread.png">
+										<img
+												alt="A photo of a game board, cards, and pieces for the Robo Race game"
+												class="slide" src="@/assets/img/portfolio/roborace/componentsSpread.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo of the Robo Race game board during play" class="slide" src="@/assets/img/portfolio/roborace/robotrace1.png">
+										<img
+												alt="A photo of the Robo Race game board during play"
+												class="slide" src="@/assets/img/portfolio/roborace/robotrace1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo of an adult playing the Robo Race game with a young child" class="slide" src="@/assets/img/portfolio/roborace/playSession.png">
+										<img
+												alt="An adult plays Robo Race with a young child"
+												class="slide" src="@/assets/img/portfolio/roborace/playSession.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo of several adults playing the Robo Race game" class="slide" src="@/assets/img/portfolio/roborace/robotrace2.png">
+										<img
+												alt="Four adults play Robo Race with the most complicated rules for the game"
+												class="slide" src="@/assets/img/portfolio/roborace/robotrace2.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -455,19 +520,30 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The Umbra title screen featuring a dark ball on the ground" class="slide" src="/static_games/umbra/cover.png">
+										<img
+												alt="The cover screen for Umbra by Aidan Buffum and William Hartman with a dark ball on the
+												ground"
+												class="slide" src="/static_games/umbra/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Umbra" class="slide" src="@/assets/img/portfolio/umbra/screenshot_1.png">
+										<img
+												alt="A ball is separated from its goal by a short wall"
+												class="slide" src="@/assets/img/portfolio/umbra/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Umbra" class="slide" src="@/assets/img/portfolio/umbra/screenshot_2.png">
+										<img
+												alt="Five balls are separated from their goals by boxes"
+												class="slide" src="@/assets/img/portfolio/umbra/screenshot_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Umbra" class="slide" src="@/assets/img/portfolio/umbra/screenshot_3.png">
+										<img
+												alt="A ball is in the corner of a maze with its objective in the other corner"
+												class="slide" src="@/assets/img/portfolio/umbra/screenshot_3.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Umbra" class="slide" src="@/assets/img/portfolio/umbra/screenshot_4.png">
+										<img
+												alt="A ball has moved halfway through a maze with a wall of darkness chasing it "
+												class="slide" src="@/assets/img/portfolio/umbra/screenshot_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -488,19 +564,30 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The Contrast Bounce title screen featuring black and white balls bouncing around" class="slide" src="/static_games/contrastbounce/cover.png">
+										<img
+												alt="The cover screen for Contrast Bound by William Hartman and Aidan Buffum with black and
+												white balls bouncing around"
+												class="slide" src="/static_games/contrastbounce/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Contrast Bounce" class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_1.png">
+										<img
+												alt="A launcher and goal position are in disconnected black spaces"
+												class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Contrast Bounce" class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_2.png">
+										<img
+												alt="A launcher and goal position are obstructed by gray walls"
+												class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Contrast Bounce" class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_3.png">
+										<img
+												alt="A launcher and goal are separated by a central wall and a neutral launch trigger"
+												class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_3.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of one of the puzzles in Contrast Bounce" class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_4.png">
+										<img
+												alt="A launcher and goal are surrounded by a variety of complex obstacles"
+												class="slide" src="@/assets/img/portfolio/contrastbounce/screenshot_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -520,16 +607,25 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The cover of House Party. Several people are standing around a house while one of them spills a drink" class="slide" src="@/assets/img/portfolio/houseparty/cover.png">
+										<img
+												alt="The cover of House Party. Several people are standing around a house while one of them
+												spills a drink"
+												class="slide" src="@/assets/img/portfolio/houseparty/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="The game bord of House Party with a timeline and a map of the house" class="slide" src="@/assets/img/portfolio/houseparty/board.png">
+										<img
+												alt="The game bord of House Party with a timeline and a map of the house"
+												class="slide" src="@/assets/img/portfolio/houseparty/board.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="Several people playing the House Party board game" class="slide" src="@/assets/img/portfolio/houseparty/playSession.png">
+										<img
+												alt="Several people playing the House Party board game"
+												class="slide" src="@/assets/img/portfolio/houseparty/playSession.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="Several people playing the House Party board game" class="slide" src="@/assets/img/portfolio/houseparty/playSession2.png">
+										<img
+												alt="Several people playing the House Party board game"
+												class="slide" src="@/assets/img/portfolio/houseparty/playSession2.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -553,19 +649,31 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The cover graphic for ExChange The World by Aidan Buffum and Kyle Trottier" class="slide" src="@/assets/img/portfolio/exchangetheworld/cover.png">
+										<img
+												alt="The cover graphic for ExChange The World by Aidan Buffum and Kyle Trottier"
+												class="slide" src="@/assets/img/portfolio/exchangetheworld/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of a soccer [football] ball highlighted while swinging in a tire swing" class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_1.png">
+										<img
+												alt="A soccer ball is highlighted while swining in a tire swing"
+												class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of miscellaneous objects floating in a pool" class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_2.png">
+										<img
+												alt="A pool is filled with miscellaneous objects from the yard. Some are floating while others
+												are sinking"
+												class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of a highlighted dog teleported into a tree by the player" class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_3.png">
+										<img
+												alt="A dog is stuck in a tree and highlighted by the swap gun"
+												class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_3.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of a highlighted squirrel in a tree with a picnic table precariously stuck on another branch" class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_4.png">
+										<img
+												alt="A squirrel is highlighted by the swap gun and a picnic table is balanced on another branch
+												in the tree"
+												class="slide" src="@/assets/img/portfolio/exchangetheworld/screenshot_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -586,22 +694,37 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="An abstract screen with the title Batastrophe surrounded by small bats" class="slide" src="@/assets/img/portfolio/batastrophe/cover.png">
+										<img
+												alt="An abstract title screen for Batastrophe with a pink background and small bats fluttering
+												around"
+												class="slide" src="@/assets/img/portfolio/batastrophe/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a bat flying through a house with a score marker for damage caused" class="slide" src="@/assets/img/portfolio/batastrophe/01.png">
+										<img
+												alt="A bat flying through a house with a score marker for damage caused"
+												class="slide" src="@/assets/img/portfolio/batastrophe/01.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A screenshot of a hastily armored human character chasing a bat through a house" class="slide" src="@/assets/img/portfolio/batastrophe/02.png">
+										<img
+												alt="A hastily armored human character chasing a bat through a house"
+												class="slide" src="@/assets/img/portfolio/batastrophe/02.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A split-screen view of asymmetric gameplay between three human characters and a bat character" class="slide" src="@/assets/img/portfolio/batastrophe/03.png">
+										<img
+												alt="A split-screen view of asymmetric gameplay between three human characters and a bat
+												character" class="slide" src="@/assets/img/portfolio/batastrophe/03.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A split-screen view of asymmetric gameplay between three human characters and a bat character" class="slide" src="@/assets/img/portfolio/batastrophe/04.png">
+										<img
+												alt="A split-screen view of asymmetric gameplay between three human characters and a bat
+												character"
+												class="slide" src="@/assets/img/portfolio/batastrophe/04.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A split-screen view of asymmetric gameplay between a human character and a bat character who has been stunned" class="slide" src="@/assets/img/portfolio/batastrophe/05.png">
+										<img
+												alt="A split-screen view of asymmetric gameplay between a human character and a bat character
+												who has been stunned"
+												class="slide" src="@/assets/img/portfolio/batastrophe/05.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -633,10 +756,15 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="An abstract icon of a purple figure exiting through a door" class="slide" src="@/assets/img/portfolio/solveyourescape/cover.png">
+										<img
+												alt="An abstract icon of a purple figure exiting through a door"
+												class="slide" src="@/assets/img/portfolio/solveyourescape/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot from Solve Your Escape" class="slide" src="@/assets/img/portfolio/solveyourescape/SolveYourEscape.png">
+										<img
+												alt="A gameplay screenshot from Solve Your Escape. A man stands in a gray room in front of
+												several empty bookshelves"
+												class="slide" src="@/assets/img/portfolio/solveyourescape/SolveYourEscape.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -658,16 +786,25 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A title graphic of earth being orbited by the moon, a billiards ball, and a soccer [football] ball" class="slide" src="@/assets/img/portfolio/littleworlds/cover.png">
+										<img
+												alt="A title graphic for Little Worlds. A model of earth is orbited by the moon, a billiards
+												ball, and a soccer ball"
+												class="slide" src="@/assets/img/portfolio/littleworlds/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of earth rolling through a small debris field in space with household objects in orbit" class="slide" src="@/assets/img/portfolio/littleworlds/screenshot_1.png">
+										<img
+												alt="Earth rolls through a debris field in space with household objects in orbit"
+												class="slide" src="@/assets/img/portfolio/littleworlds/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of mars rolling through a small debris field in space with household objects in orbit" class="slide" src="@/assets/img/portfolio/littleworlds/screenshot_2.png">
+										<img
+												alt="Mars rolls through a debris field in space with household objects in orbit"
+												class="slide" src="@/assets/img/portfolio/littleworlds/screenshot_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of pluto rolling through a small debris field in space with household objects in orbit" class="slide" src="@/assets/img/portfolio/littleworlds/screenshot_3.png">
+										<img
+												alt="Pluto rolls through a debris field in space with household objects in orbit"
+												class="slide" src="@/assets/img/portfolio/littleworlds/screenshot_3.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -689,19 +826,30 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="The I Dig It title screen" class="slide" src="@/assets/img/portfolio/idigit/cover.png">
+										<img
+												alt="The I Dig It title screen"
+												class="slide" src="@/assets/img/portfolio/idigit/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="The main menu for I Dig It with play instructions" class="slide" src="@/assets/img/portfolio/idigit/screenshot_title.png">
+										<img
+												alt="The main menu of I Dig It. The screen shows the game's controls while the blob characters
+												and blocks that make up the world rain chaotically in the background"
+												class="slide" src="@/assets/img/portfolio/idigit/screenshot_title.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="Two simple blob game characters digging holes in a blocky field" class="slide" src="@/assets/img/portfolio/idigit/screenshot_1.png">
+										<img
+												alt="Two simple blob game characters digging holes in a blocky field"
+												class="slide" src="@/assets/img/portfolio/idigit/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="An end screen announcing a red blob character as the winner" class="slide" src="@/assets/img/portfolio/idigit/screenshot_winner.png">
+										<img
+												alt="An end screen announcing a red blob character as the winner"
+												class="slide" src="@/assets/img/portfolio/idigit/screenshot_winner.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A photo of two people playing I Dig It on a large screen with a smiling bystander" class="slide" src="@/assets/img/portfolio/idigit/WPIShowfest_Spring2019.png">
+										<img
+												alt="A photo of two people playing I Dig It on a large screen with a smiling bystander"
+												class="slide" src="@/assets/img/portfolio/idigit/WPIShowfest_Spring2019.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -726,19 +874,29 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A pixelated wizard sitting in grass with the text Wizards vs Robots" class="slide" src="@/assets/img/portfolio/wizardsvsrobots/titleSquare.png">
+										<img
+												alt="A pixelated wizard sitting in grass with the text Wizards vs Robots"
+												class="slide" src="@/assets/img/portfolio/wizardsvsrobots/titleSquare.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A pixelated wizard shooting a fire ball at a robot" class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_1.png">
+										<img
+												alt="A wizard shoots fire at a robot"
+												class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A pixelated wizard in an icy cave with a red orb" class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_4.png">
+										<img
+												alt="A wizard in an icy cave with a red orb"
+												class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_4.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A pixelated wizard in the clouds surrounded by a ring of lightning" class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_5.png">
+										<img
+												alt="A wizard fights robots in the clouds, surrounded by a ring of lightning"
+												class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_5.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A pixelated wizard fighting many robots in a volcano" class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_8.png">
+										<img
+												alt="A wizard shoots fire at robots in a world full of rocks and lava"
+												class="slide" src="@/assets/img/portfolio/wizardsvsrobots/screenshot_8.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -764,16 +922,24 @@ main {
 										<img alt="A title screen with a smiling barista and the text Joe By Aidan Buffum" class="slide" src="@/assets/img/portfolio/joe/titleSquare.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot of a character standing on grass" class="slide" src="@/assets/img/portfolio/joe/screenshot_1.png">
+										<img
+												alt="A pixelated barista walks over grass on his way to work. His boss is standing outside"
+												class="slide" src="@/assets/img/portfolio/joe/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="An awkward dialogue screen with only the letter K" class="slide" src="@/assets/img/portfolio/joe/screenshot_2.png">
+										<img
+												alt="An awkward dialogue screen over a strange paved structure with only the letter K"
+												class="slide" src="@/assets/img/portfolio/joe/screenshot_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A pithy dialogue screen about coffee preferences" class="slide" src="@/assets/img/portfolio/joe/screenshot_3.png">
+										<img
+												alt="A pithy dialogue screen about a character's coffee preferences"
+												class="slide" src="@/assets/img/portfolio/joe/screenshot_3.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A dialogue screen about a fountain and town planning" class="slide" src="@/assets/img/portfolio/joe/screenshot_4.png">
+										<img
+												alt="A dialogue screen where a smiling character compliments a a fountain and the town planner"
+												class="slide" src="@/assets/img/portfolio/joe/screenshot_4.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -796,13 +962,22 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A screaming cartoon shark and the text Take A Breather By Aidan Buffum" class="slide" src="@/assets/img/portfolio/takeabreather/cover.png">
+										<img
+												alt="A cartoon shark has its mouth wide open as if it is shouting. The title over its head
+												reads Take A Breather By Aidan Buffum"
+												class="slide" src="@/assets/img/portfolio/takeabreather/cover.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A shark flopping down a hill with water bottles raining down around it" class="slide" src="@/assets/img/portfolio/takeabreather/screenshot_1.png">
+										<img
+												alt="A shark flops cartoonishly over grassy hills. Water bottles are raining down from the sky
+												around it"
+												class="slide" src="@/assets/img/portfolio/takeabreather/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A stingray in a top hat on a crosswalk" class="slide" src="@/assets/img/portfolio/takeabreather/screenshot_2.png">
+										<img
+												alt="A stingray lies flat on a crosswalk. It is wearing a top hat and their is a bow tie on the
+												ground next to it"
+												class="slide" src="@/assets/img/portfolio/takeabreather/screenshot_2.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -824,19 +999,26 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A title screen with the text Murder Bee Wrote" class="slide" src="@/assets/img/portfolio/murderbeewrote/titleSquare.png">
+										<img
+												alt="A title graphic with the text Murder Bee Wrote over a honeycomb pattern. The word Murder
+												is stylized to look like blood"
+												class="slide" src="@/assets/img/portfolio/murderbeewrote/titleSquare.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="An angry bee running on two legs over grass" class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_1.png">
+										<img
+												alt="An angry bee runs on two legs over grass"
+												class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="An angry bee running on two legs over grass" class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_2.png">
+										<img
+												alt="An angry bee runs on two legs over grass. It is throwing a stinger at another bee"
+												class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_2.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="An angry bee running on two legs over grass" class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_3.png">
-									</swiper-slide>
-									<swiper-slide>
-										<img alt="A Game Over screen with the text you done been stung" class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_4.png">
+										<img
+												alt="An angry bee runs on two legs over grass. At the top of the screen, text indicates the
+												bee is ready to throw a stinger at the other bees"
+												class="slide" src="@/assets/img/portfolio/murderbeewrote/screenshot_3.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -856,13 +1038,21 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A title screen with a crab and bright text hyping its dancing ability" class="slide" src="@/assets/img/portfolio/crabdabrevolution/titleSquare.png">
+										<img
+												alt="A dancing crab parodies the title screen of Dance Dance Revolution. It is surrounded by the
+												word &quot;Jam&quot;"
+												class="slide" src="@/assets/img/portfolio/crabdabrevolution/titleSquare.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A crab-themed rhythm game" class="slide" src="@/assets/img/portfolio/crabdabrevolution/gameplay.png">
+										<img
+												alt="A crab dances on sand in front of a disturbing lobster-like character. Hermit crabs
+												scrolling down from the top of the screen indicate which dance moves the player needs to make next"
+												class="slide" src="@/assets/img/portfolio/crabdabrevolution/gameplay.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A loss screen with a distraught crab and bright messages shaming the player" class="slide" src="@/assets/img/portfolio/crabdabrevolution/loss_screen.png">
+										<img
+												alt="A loss screen with a distraught crab and bright messages shaming the player"
+												class="slide" src="@/assets/img/portfolio/crabdabrevolution/loss_screen.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -882,13 +1072,13 @@ main {
 							<div class="showcase-gallery">
 								<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 									<swiper-slide>
-										<img alt="A title screen with a submarine the text Beneath the Surface" class="slide" src="@/assets/img/portfolio/beneaththesurface/coverSquare.png">
+										<img alt="A title screen with a submarine and the text Beneath the Surface" class="slide" src="@/assets/img/portfolio/beneaththesurface/coverSquare.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot from Beneath the Surface" class="slide" src="@/assets/img/portfolio/beneaththesurface/screenshot1.png">
+										<img alt="A submarine moves through water over sand" class="slide" src="@/assets/img/portfolio/beneaththesurface/screenshot1.png">
 									</swiper-slide>
 									<swiper-slide>
-										<img alt="A gameplay screenshot from Beneath the Surface" class="slide" src="@/assets/img/portfolio/beneaththesurface/screenshot2.png">
+										<img alt="A submarine moves through an underwater cave" src="@/assets/img/portfolio/beneaththesurface/screenshot2.png">
 									</swiper-slide>
 								</swiper>
 							</div>
@@ -997,7 +1187,7 @@ main {
 									Submitted to the <a href="https://scitech.aiaa.org/" target="_blank">AIAA SciTech Forum</a>
 								</p>
 							</div>
-						</div> <!-- Digital Twins for Collision Avoidance --> <!-- Co-Authors: Anahita Imanian, Matthew Sabin, Austin Whitesell, Anthony Matthews -->
+						</div> <!-- Digital Twins for Collision Avoidance --> <!-- Co-Authors: Anahita Imanian, Shereef Sayed, Matthew Sabin, Austin Whitesell, Anthony Matthews -->
 						<div class="wide-showcase" style="width:868px">
 							<h2>Data Generation for Computer Vision Segmentation</h2>
 							<div class="showcase-tags">
@@ -1014,7 +1204,10 @@ main {
 								<div class="showcase-gallery">
 									<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
 										<swiper-slide>
-											<img alt="A split-image comparison between a sparse virtual forest and a colored segmentation map classifying the parts of the forest with different colors" class="slide" src="@/assets/img/portfolio/synthdataforcars/cover.png">
+											<img
+													alt="A split-image comparison between a sparse virtual forest and a colored segmentation map
+													classifying the parts of the forest with different colors"
+													class="slide" src="@/assets/img/portfolio/synthdataforcars/cover.png">
 										</swiper-slide>
 									</swiper>
 								</div>
@@ -1034,7 +1227,7 @@ main {
 								</div>
 							</div>
 						</div> <!-- Synthetic Data Generation for Autonomous Vehicles --> <!-- Co-Authors: Daniel Powell, Cody Priess, Chris Galvan, Nicholas Arcaro -->
-						<div class="wide-showcase" style="width:300px">
+						<div class="wide-showcase" style="width:868px">
 							<h2 style="font-size:20px">One World Terrain Experimentation</h2>
 							<div class="showcase-tags" style="height:40px">
 								<div class="showcase-tag">Real World Data</div>
@@ -1044,17 +1237,33 @@ main {
 								<div class="showcase-tag">Unity</div>
 								<div class="showcase-tag">Unreal Engine</div>
 							</div>
-							<div class="showcase-description-section">
-								<p class="showcase-description">
-									Utilizing public datasets for street maps, terrain information, and land use information to
-									generate high-fidelity and immersive environments for games, simulations, and training
-									tools in real time.
-								</p>
-								<p class="showcase-description showcase-little-text">
-									Part of the
-									<a href="https://www.cpest3.army.mil/Project-Offices/PM-SIM/-PdM-CSE/OWT/" target="_blank">One World Terrain</a>
-									project.
-								</p>
+							<div class="wide-showcase-content">
+								<div class="showcase-gallery" style="height:180px;min-height:180px;max-height:180px">
+									<swiper :cssMode="true" :loop="true" :navigation="true" :pagination="pagination" :modules="modules" class="mySwiper">
+										<swiper-slide>
+											<img
+													alt="Three-dimensional projections of buildings sitting on top of projections of satellite
+													imagery of a coastal city"
+													class="slide" src="@/assets/img/portfolio/owt.png">
+										</swiper-slide>
+									</swiper>
+								</div>
+								<div class="showcase-description-section">
+									<p class="showcase-description">
+										Utilizing public datasets for street maps, terrain information, and land use information to
+										generate high-fidelity and immersive environments for games, simulations, and training
+										tools in real time.
+									</p>
+									<p class="showcase-description">
+										Over the course of the experiment, equivalent automated frameworks were developed for Unity, Unreal
+										Engine, and generic 3D-viewing applications.
+									</p>
+									<p class="showcase-description showcase-little-text">
+										Part of the
+										<a href="https://www.cpest3.army.mil/Project-Offices/PM-SIM/-PdM-CSE/OWT/" target="_blank">One World Terrain</a>
+										project.
+									</p>
+								</div>
 							</div>
 						</div> <!-- One World Terrain Experimentation --> <!-- Co-Authors: Brian Parrish, Zachary Evans, David Prochnow, Steven Prine -->
 						<div class="wide-showcase" style="width:560px">
